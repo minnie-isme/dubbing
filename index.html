@@ -62,14 +62,30 @@
 
   /* grid */
   .works{
-    display:grid;grid-template-columns:1fr;gap:26px;
-    padding:12px 0 10px;
+    display:flex;gap:18px;
+    padding:12px 0 6px;
+    overflow-x:auto;overflow-y:hidden;
+    scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+    overscroll-behavior-x:contain;
   }
+  .works::-webkit-scrollbar{display:none}
   .card{
     background:var(--cream);
     border-radius:18px;
     padding:22px 18px 26px;
+    flex:0 0 88%;
+    scroll-snap-align:center;
   }
+  .works-nav{display:flex;justify-content:center;gap:10px;margin:16px 0 0}
+  .wnav{
+    width:44px;height:44px;border-radius:999px;border:1px solid var(--ink-15,rgba(77,53,51,.18));
+    background:transparent;color:var(--ink);font-size:17px;line-height:1;cursor:pointer;
+    display:grid;place-items:center;font-family:var(--sans);
+  }
+  .wnav:active{background:rgba(77,53,51,.06)}
+  .hint{text-align:center;font-size:12px;letter-spacing:.08em;color:var(--ink-55);margin:10px 0 0}
   .cardhead{display:flex;align-items:baseline;gap:12px;margin:0 0 4px;padding:0 4px}
   .num{
     font-family:var(--serif);font-size:14px;letter-spacing:.12em;color:var(--ink-30);
@@ -107,7 +123,8 @@
     .card{padding:28px 26px 30px}
   }
   @media (min-width:1080px){
-    .works{grid-template-columns:1fr 1fr;gap:30px}
+    .works{gap:26px}
+    .card{flex:0 0 min(560px,64%)}
     .wrap{padding:0 32px}
   }
 </style>
@@ -141,9 +158,19 @@
       <a class="openlink" href="https://www.instagram.com/reel/DhQGLLlB3ZA/">在 Instagram 開啟 ↗</a>
     </article>
 
+    <article class="card">
+      <div class="cardhead"><span class="num">02</span><h2 class="title">格雷的五十道陰影<span class="en">Fifty Shades of Grey</span></h2></div>
+      <p class="meta">2026.12.03 · Instagram Reel</p>
+      <div class="embed">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgfG9hizLlx/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+          <a href="https://www.instagram.com/reel/DgfG9hizLlx/">在 Instagram 上看這支影片</a>
+        </blockquote>
+      </div>
+      <a class="openlink" href="https://www.instagram.com/reel/DgfG9hizLlx/">在 Instagram 開啟 ↗</a>
+    </article>
 
     <article class="card">
-      <div class="cardhead"><span class="num">02</span><h2 class="title">飛天小女警<span class="en">The Powerpuff Girls</span></h2></div>
+      <div class="cardhead"><span class="num">03</span><h2 class="title">飛天小女警<span class="en">The Powerpuff Girls</span></h2></div>
       <p class="meta">2026.12.01 · Instagram Reel</p>
       <div class="embed">
         <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgZ7tKKTu5F/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
@@ -154,7 +181,7 @@
     </article>
 
     <article class="card">
-      <div class="cardhead"><span class="num">03</span><h2 class="title">哈利波特<span class="en">Harry Potter</span></h2></div>
+      <div class="cardhead"><span class="num">04</span><h2 class="title">哈利波特<span class="en">Harry Potter</span></h2></div>
       <p class="meta">2026.11.28 · Instagram Reel</p>
       <div class="embed">
         <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgUTuOfBX1a/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
@@ -164,6 +191,22 @@
       <a class="openlink" href="https://www.instagram.com/reel/DgUTuOfBX1a/">在 Instagram 開啟 ↗</a>
     </article>
 
+    <article class="card">
+      <div class="cardhead"><span class="num">05</span><h2 class="title">辣妹過招<span class="en">Mean Girls</span></h2></div>
+      <p class="meta">2026.11.22 · Instagram Reel</p>
+      <div class="embed">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgCzasfB-If/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+          <a href="https://www.instagram.com/reel/DgCzasfB-If/">在 Instagram 上看這支影片</a>
+        </blockquote>
+      </div>
+      <a class="openlink" href="https://www.instagram.com/reel/DgCzasfB-If/">在 Instagram 開啟 ↗</a>
+    </article>
+
+    <div class="works-nav">
+      <button type="button" class="wnav" data-dir="-1" aria-label="上一支">←</button>
+      <button type="button" class="wnav" data-dir="1" aria-label="下一支">→</button>
+    </div>
+    <p class="hint">左右滑動看下一支</p>
 
   </section>
 
@@ -179,6 +222,19 @@
   </footer>
 </main>
 
+<script>
+  (function(){
+    var w=document.querySelector('.works');
+    if(!w) return;
+    document.querySelectorAll('.wnav').forEach(function(b){
+      b.addEventListener('click',function(){
+        var c=w.querySelector('.card'); if(!c) return;
+        var step=c.getBoundingClientRect().width+18;
+        w.scrollBy({left:step*Number(b.dataset.dir),behavior:'smooth'});
+      });
+    });
+  })();
+</script>
 <script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
