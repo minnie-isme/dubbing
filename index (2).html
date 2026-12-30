@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>配音作品｜Minnie 英文口說課</title>
+<meta name="description" content="Minnie 的英文配音作品：用聲音演一遍喜歡的角色。每一支都能直接在這裡播放。">
+<meta property="og:title" content="配音作品｜Minnie 英文口說課">
+<meta property="og:description" content="用聲音演一遍喜歡的角色。每一支都能直接在這裡播放。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FDFCFB'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%234D3533'%3EM%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --paper:#FDFCFB;
+    --cream:#F4EFEC;
+    --ink:#4D3533;
+    --ink-70:rgba(77,53,51,.70);
+    --ink-55:rgba(77,53,51,.55);
+    --ink-30:rgba(77,53,51,.30);
+    --line:rgba(77,53,51,.12);
+    --green:#06C755;
+    --gold:#E4C36A;
+    --serif:"Cormorant Garamond","Noto Serif TC",Georgia,"PingFang TC","Songti TC",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC","Helvetica Neue",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:16px;
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  /* header */
+  .top{border-bottom:1px solid var(--line)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+  .brand{font-family:var(--serif);font-size:18px;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+  .toplink{font-size:13px;letter-spacing:.04em;color:var(--ink-55);text-decoration:none;white-space:nowrap}
+  .toplink:hover{color:var(--ink)}
+
+  /* hero */
+  .hero{padding:56px 0 30px}
+  .eyebrow{
+    font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--ink-55);margin:0 0 14px
+  }
+  h1{
+    font-family:var(--serif);font-weight:500;
+    font-size:44px;line-height:1.2;margin:0 0 10px;letter-spacing:.01em
+  }
+  h1 .en{display:block;font-size:19px;letter-spacing:.08em;color:var(--ink-55);margin-top:8px;font-weight:400}
+  .lead{max-width:34em;margin:18px 0 0;color:var(--ink-70);font-size:16px}
+  .lead mark{background:linear-gradient(transparent 58%, var(--gold) 58%);color:inherit;padding:0 2px}
+
+  /* grid */
+  .works{
+    display:grid;grid-template-columns:1fr;gap:26px;
+    padding:12px 0 10px;
+  }
+  .card{
+    background:var(--cream);
+    border-radius:18px;
+    padding:22px 18px 26px;
+  }
+  .cardhead{display:flex;align-items:baseline;gap:12px;margin:0 0 4px;padding:0 4px}
+  .num{
+    font-family:var(--serif);font-size:14px;letter-spacing:.12em;color:var(--ink-30);
+    min-width:2.1em
+  }
+  .title{font-family:var(--serif);font-size:22px;font-weight:500;line-height:1.35;margin:0}
+  .title .en{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-55);margin-top:5px}
+  .meta{
+    margin:10px 0 16px;padding:0 4px 0 calc(2.1em + 12px);
+    font-size:12px;letter-spacing:.06em;color:var(--ink-55)
+  }
+  .embed{display:flex;justify-content:center}
+  .embed .instagram-media{margin:0 auto !important;max-width:540px !important;min-width:0 !important;width:100% !important;border-radius:12px !important}
+  .openlink{
+    display:block;text-align:center;margin-top:16px;font-size:12.5px;
+    letter-spacing:.06em;color:var(--ink-55);text-decoration:none
+  }
+  .openlink:hover{color:var(--ink);text-decoration:underline}
+
+  /* footer */
+  .foot{margin-top:44px;border-top:1px solid var(--line);padding:34px 0 64px}
+  .foot h2{font-family:var(--serif);font-size:24px;font-weight:500;margin:0 0 8px}
+  .foot p{margin:0 0 22px;color:var(--ink-70);font-size:15px;max-width:34em}
+  .btns{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-block;text-decoration:none;font-size:14px;letter-spacing:.04em;
+    padding:13px 22px;border-radius:14px;border:1px solid var(--line);color:var(--ink)
+  }
+  .btn.primary{background:var(--green);border-color:var(--green);color:#fff}
+  .fine{margin-top:26px;font-size:12px;color:var(--ink-30);letter-spacing:.04em}
+
+  @media (min-width:760px){
+    .hero{padding:72px 0 34px}
+    h1{font-size:54px}
+    .card{padding:28px 26px 30px}
+  }
+  @media (min-width:1080px){
+    .works{grid-template-columns:1fr 1fr;gap:30px}
+    .wrap{padding:0 32px}
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="https://minnie-isme.github.io/">Minnie 英文口說課</a>
+    <a class="toplink" href="https://minnie-isme.github.io/">回到課程頁 →</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="eyebrow">配音作品 · Dubbing Works</p>
+    <h1>配音作品<span class="en">English Dubbing</span></h1>
+    <p class="lead">用聲音演一遍喜歡的角色。每一支都可以直接在這裡播放，<mark>點一下就開始</mark>。</p>
+  </section>
+
+  <section class="works" id="works">
+
+    <article class="card">
+      <div class="cardhead"><span class="num">01</span><h2 class="title">沙丘<span class="en">Dune</span></h2></div>
+      <p class="meta">2026.12.22 · Instagram Reel</p>
+      <div class="embed">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DhQGLLlB3ZA/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+          <a href="https://www.instagram.com/reel/DhQGLLlB3ZA/">在 Instagram 上看這支影片</a>
+        </blockquote>
+      </div>
+      <a class="openlink" href="https://www.instagram.com/reel/DhQGLLlB3ZA/">在 Instagram 開啟 ↗</a>
+    </article>
+
+    <article class="card">
+      <div class="cardhead"><span class="num">02</span><h2 class="title">格雷的五十道陰影<span class="en">Fifty Shades of Grey</span></h2></div>
+      <p class="meta">2026.12.03 · Instagram Reel</p>
+      <div class="embed">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgfG9hizLlx/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+          <a href="https://www.instagram.com/reel/DgfG9hizLlx/">在 Instagram 上看這支影片</a>
+        </blockquote>
+      </div>
+      <a class="openlink" href="https://www.instagram.com/reel/DgfG9hizLlx/">在 Instagram 開啟 ↗</a>
+    </article>
+
+    <article class="card">
+      <div class="cardhead"><span class="num">03</span><h2 class="title">飛天小女警<span class="en">The Powerpuff Girls</span></h2></div>
+      <p class="meta">2026.12.01 · Instagram Reel</p>
+      <div class="embed">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgZ7tKKTu5F/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+          <a href="https://www.instagram.com/reel/DgZ7tKKTu5F/">在 Instagram 上看這支影片</a>
+        </blockquote>
+      </div>
+      <a class="openlink" href="https://www.instagram.com/reel/DgZ7tKKTu5F/">在 Instagram 開啟 ↗</a>
+    </article>
+
+    <article class="card">
+      <div class="cardhead"><span class="num">04</span><h2 class="title">哈利波特<span class="en">Harry Potter</span></h2></div>
+      <p class="meta">2026.11.28 · Instagram Reel</p>
+      <div class="embed">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgUTuOfBX1a/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+          <a href="https://www.instagram.com/reel/DgUTuOfBX1a/">在 Instagram 上看這支影片</a>
+        </blockquote>
+      </div>
+      <a class="openlink" href="https://www.instagram.com/reel/DgUTuOfBX1a/">在 Instagram 開啟 ↗</a>
+    </article>
+
+    <article class="card">
+      <div class="cardhead"><span class="num">05</span><h2 class="title">辣妹過招<span class="en">Mean Girls</span></h2></div>
+      <p class="meta">2026.11.22 · Instagram Reel</p>
+      <div class="embed">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgCzasfB-If/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14">
+          <a href="https://www.instagram.com/reel/DgCzasfB-If/">在 Instagram 上看這支影片</a>
+        </blockquote>
+      </div>
+      <a class="openlink" href="https://www.instagram.com/reel/DgCzasfB-If/">在 Instagram 開啟 ↗</a>
+    </article>
+
+  </section>
+
+  <footer class="foot">
+    <h2>想用英文演一遍自己的台詞？</h2>
+    <p>我是 Minnie，在 AmazingTalker 累積 7,000+ 堂課。從 25 分鐘的體驗課開始，我們先找出你真正卡住的地方。</p>
+    <div class="btns">
+      <a class="btn primary" href="https://minnie-isme.github.io/">回到課程頁</a>
+      <a class="btn" href="https://www.instagram.com/minnie_isme/">Instagram @minnie_isme</a>
+      <a class="btn" href="https://lin.ee/QZnwoNt">加 LINE 聊聊</a>
+    </div>
+    <p class="fine">影片由 Instagram 提供播放，點擊播放後由 Instagram 載入。</p>
+  </footer>
+</main>
+
+<script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
